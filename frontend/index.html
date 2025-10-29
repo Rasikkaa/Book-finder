@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Finder - AI-Powered Book Discovery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Book Finder</h1>
+            <p>Discover books with AI-powered insights</p>
+        </header>
+
+        <div class="search-section">
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search for books by title, author, or keyword...">
+                <button id="searchBtn">Search</button>
+            </div>
+            
+            <div class="mood-search">
+                <input type="text" id="moodInput" placeholder="How are you feeling? (e.g., adventurous, romantic, mysterious)">
+                <button id="moodBtn">Get Mood-Based Suggestions</button>
+            </div>
+        </div>
+
+        <div id="loading" class="loading hidden">Searching...</div>
+        
+        <div id="results" class="results"></div>
+        
+        <div id="bookModal" class="modal hidden">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <div id="bookDetails"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
